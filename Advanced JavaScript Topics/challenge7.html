@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>closure challenge 7</title>
+</head>
+<body>
+  <h1>Closure: User Authentication</h1>
+</body>
+<script>
+  function authenticate(storedPassword) {
+    return function (inputPassword) {
+      return inputPassword === storedPassword;
+    };
+  }
+
+  const checkPassword = authenticate("secret123");
+
+  console.log(checkPassword("wrong"));      
+  console.log(checkPassword("secret123")); 
+</script>
+</html>

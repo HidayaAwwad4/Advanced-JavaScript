@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>closure challenge 9</title>
+</head>
+<body>
+  <h1>Closure: Count Function Calls</h1>
+</body>
+<script>
+  function callCounter() {
+    let count = 0;
+
+    return function () {
+      count++;
+      console.log("Function called", count, "times");
+    };
+  }
+
+  const countCalls = callCounter();
+
+  countCalls(); 
+  countCalls(); 
+  countCalls();
+</script>
+</html>

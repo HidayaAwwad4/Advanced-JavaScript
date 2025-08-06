@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Lazy Loading Module Example</title>
+</head>
+<body>
+  <h1>Lazy Loading with import()</h1>
+  <button id="loadBtn">Load Math Module</button>
+
+  <script type="module">
+    const loadButton = document.getElementById("loadBtn");
+
+    loadButton.addEventListener("click", async () => {
+      try {
+        const math = await import('./mathUtils.js');
+        const sum = math.add(5, 3);
+        const product = math.multiply(4, 2);
+
+        console.log("Sum:", sum);
+        console.log("Product:", product);
+      } catch (error) {
+        console.error("Failed to load module:", error);
+      }
+    });
+  </script>
+</body>
+</html>

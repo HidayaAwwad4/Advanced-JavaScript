@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>closure challenge 5</title>
+</head>
+<body>
+  <h1>Closure: Store and Add Values</h1>
+</body>
+<script>
+  function createListManager() {
+    let values = [];
+
+    return function(newValue) {
+      values.push(newValue);
+      console.log("Current List:", values);
+    };
+  }
+
+  const addToList = createListManager();
+  addToList("Apple");  
+  addToList("Banana"); 
+  addToList("Orange");  
+</script>
+</html>

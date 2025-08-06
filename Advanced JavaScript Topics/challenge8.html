@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>closure challenge 8</title>
+</head>
+<body>
+  <h1>Closure: Person with Getters and Setters</h1>
+</body>
+<script>
+  function createPerson(name, age) {
+    return {
+      getName() {
+        return name;
+      },
+      setName(newName) {
+        name = newName;
+      },
+      getAge() {
+        return age;
+      },
+      setAge(newAge) {
+        age = newAge;
+      }
+    };
+  }
+
+  const person = createPerson("Hidaya", 21);
+  console.log(person.getName());
+  console.log(person.getAge());  
+
+  person.setName("Slasabeel");
+  person.setAge(19);
+
+  console.log(person.getName());
+  console.log(person.getAge());  
+</script>
+</html>

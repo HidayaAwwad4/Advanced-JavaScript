@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ES6 Modules Example</title>
+</head>
+<body>
+  <h1>Check the Console for Module Output</h1>
+
+  <script type="module">
+    import { add, subtract } from './mathES6.js';
+
+    console.log("ES6 Add:", add(5, 3));         // 8
+    console.log("ES6 Subtract:", subtract(5, 3));  // 2
+  </script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>closure challenge 6</title>
+</head>
+<body>
+  <h1>Closure: Fibonacci with Memoization</h1>
+</body>
+<script>
+  function fibonacciMemo() {
+    const cache = {};
+
+    function fib(n) {
+      if (n <= 1) return n;
+      if (cache[n]) return cache[n];
+
+      cache[n] = fib(n - 1) + fib(n - 2);
+      return cache[n];
+    }
+
+    return fib;
+  }
+
+  const fibonacci = fibonacciMemo();
+
+  console.log(fibonacci(6));  
+  console.log(fibonacci(10)); 
+  console.log(fibonacci(20)); 
+</script>
+</html>

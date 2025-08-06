@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>closure challenge 4</title>
+</head>
+<body>
+  <h1>Callback with Closure: Delayed Greeting</h1>
+</body>
+<script>
+  function delayedGreeting(message, delay) {
+    return function () {
+      setTimeout(() => {
+        console.log(message);
+      }, delay);
+    };
+  }
+
+  const greet = delayedGreeting("Hello after 2 seconds", 2000);
+  greet(); 
+</script>
+</html>

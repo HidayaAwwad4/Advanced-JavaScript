@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>closure challenge 3</title>
+</head>
+<body>
+  <h1>Closure: Create Adder Function</h1>
+</body>
+<script>
+  function createAdder(x) {
+    return function(y) {
+      return x + y;
+    };
+  }
+
+  const add5 = createAdder(5);
+  console.log(add5(10)); 
+
+  const add10 = createAdder(10);
+  console.log(add10(3));
+</script>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>closure challenge 1</title>
+</head>
+<body>
+  <h1>Closure Example with Counter</h1>
+</body>
+<script>
+  function createCounter() {
+    let count = 0;
+    return function () {
+      count++;
+      console.log("Count:", count);
+    };
+  }
+
+  const counter = createCounter();
+  counter();
+  counter();
+  counter();
+</script>
+</html>

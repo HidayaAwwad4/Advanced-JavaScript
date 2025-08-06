@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>closure challenge 10</title>
+</head>
+<body>
+  <h1>Closure: Button Click Counter</h1>
+  <button id="clickBtn">Click Me</button>
+  <p id="countDisplay">Clicked 0 times</p>
+</body>
+<script>
+  function buttonClickHandler() {
+    let count = 0;
+
+    return function () {
+      count++;
+      document.getElementById("countDisplay").textContent = `Clicked ${count} times`;
+    };
+  }
+
+  const handleClick = buttonClickHandler();
+  document.getElementById("clickBtn").addEventListener("click", handleClick);
+</script>
+</html>
+
